@@ -84,6 +84,35 @@ I'm a passionate software developer focused on building scalable applications us
 
 # 🚀 Featured Projects
 
+## 🏨 AUREVIA — AI-Powered Hotel Booking & Management Platform
+
+A full-stack, multi-role hotel discovery, booking, and property operations platform for **Guests**, **Hotel Partners**, and **Platform Administrators**, featuring geospatial search, real-time room holds, online payments, and role-isolated AI assistants.
+
+### ✨ Key Highlights
+
+- Built with **FastAPI (Python 3.12), PostgreSQL 16 (PostGIS + pgvector), Redis, and React 19 + TypeScript**
+- **Geospatial Discovery & Dynamic Pricing:** City, landmark, and "near me" PostGIS radius search, interactive Leaflet maps, floor-band × meal-plan pricing, coupons, and GST invoices
+- **Booking & Concurrency Safety:** 10-minute Redis/Postgres room holds (`btree_gist` exclusion constraints), instant PDF vouchers with QR check-in, and transactional emails via Brevo HTTPS API
+- **Razorpay Integration:** End-to-end Checkout.js payment verification, HMAC-verified webhooks, refunds, and hotel payout ledger tracking
+- **Role-Based AI Assistants (`Aurevia Intelligence`):** LangGraph + Groq agents with strict tool isolation across Guest booking, Hotel Manager desk operations, and Super Admin platform oversight
+- **Security & RBAC:** JWT rotation with HTTP-only cookies, Google OAuth 2.0, exclusive Super Admin enforcement (`sub` pinning), and immutable security audit logs
+
+### 🛠️ Tech Stack
+
+**FastAPI • Python 3.12 • PostgreSQL (PostGIS + pgvector) • Redis • React 19 • TypeScript • LangGraph • Groq AI • Razorpay**
+
+<p>
+<a href="https://github.com/Pradeep7895/Aurevia">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://aurevia-red-two.vercel.app">
+<img src="https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge&logo=vercel"/>
+</a>
+</p>
+
+---
+
 ## 🌐 FlowStack — Task Management & Collaboration Platform
 
 A full-stack, Kanban-based project management and collaboration platform built to enable teams to organize workspaces, manage boards, track tasks, and collaborate efficiently.
